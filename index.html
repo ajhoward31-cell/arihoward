@@ -400,6 +400,7 @@
   @media (min-width:820px){ .card.realiste{flex-direction:row} .projects .card.realiste .media{width:42%;aspect-ratio:4/3;align-self:center;margin:8px 0 8px 8px} .card.realiste .body{padding:22px 28px} .card.realiste:hover{transform:translateY(-6px) scale(1.015)} }
   .pr-callout{font:600 17px/1.35 var(--serif);font-style:italic;color:var(--accent,#5a1f45);margin:4px 0}
   .pr-list{margin:0;padding-left:20px;display:grid;gap:4px}
+  .zoom.wide{aspect-ratio:16/9}
   /* galleries of sketches show the whole image */
   .zoom.pos-l img{object-position:18% 50%}
   .zoom.contain{background:#fff}
@@ -937,6 +938,15 @@
 
   <div class="subhead"><h3>Hands-On</h3><span class="count">3 projects</span></div>
   <section class="projects">
+    <article class="card realiste jelly">
+      <div class="media"><img src="img/27ea46a091bc.jpg" alt="Réaliste presentation board: the Réaliste logo and the line “Tailored to grow with you and your career” beside a render of Pinnacle with wood modules, pink and orange pegboard faces, a blue drawer and colored shelves"></div>
+      <div class="body">
+        <h3>Réaliste</h3>
+        <span class="date">Fall ’26</span>
+        <div class="tags"><b>Brand research</b><b>Woodworking</b><b>Laser cutting</b><b>Rendering</b></div>
+        <p>A desk storage brand, starring Pinnacle, a modular system that keeps your things organized and on display.</p>
+      </div>
+    </article>
     <article class="card sweet jelly">
       <div class="media"><img src="img/7a3726552352.jpg" alt="Top-down render of the SweetStencil on a marble counter: the squeegee spreading icing across the floral stencil over the muffin tin, beside a whisk, a cracked egg, a cutting board and finished cupcakes"></div>
       <div class="body">
@@ -953,15 +963,6 @@
         <span class="date">Fall ’25</span>
         <div class="tags"><b>Foam refinement</b><b>Digital sketching</b><b>KeyShot</b></div>
         <p>A small, IV-bag-inspired carrier that clips onto a healthcare worker’s belt loop.</p>
-      </div>
-    </article>
-    <article class="card realiste jelly">
-      <div class="media"><img src="img/27ea46a091bc.jpg" alt="Réaliste presentation board: the Réaliste logo and the line “Tailored to grow with you and your career” beside a render of Pinnacle with wood modules, pink and orange pegboard faces, a blue drawer and colored shelves"></div>
-      <div class="body">
-        <h3>Réaliste</h3>
-        <span class="date">Fall ’26</span>
-        <div class="tags"><b>Brand research</b><b>Woodworking</b><b>Laser cutting</b><b>Rendering</b></div>
-        <p>A desk storage brand, starring Pinnacle, a modular system that keeps your things organized and on display.</p>
       </div>
     </article>
   </section>
@@ -1709,10 +1710,10 @@ window.sharedAC = () => { if (!window.__sharedAC) { const A = window.AudioContex
         groups:[{"name": "Renders", "renders": [["img/8d34df2679b7.jpg", "MediGo by Howacure poster: two translucent teal renders of the belt loop bag, one open with a pill bottle inside, under the line \u201cWhat\u2019s your medicine?\u201d", "contain"], ["img/3a3761d1ed83.jpg", "Render of MediGo in translucent teal: one opened to show a pill bottle and compartments inside, a second closed behind it", "contain"], ["img/81ccbf17ab0c.jpg", "MediGo in translucent teal and purple, held open by a hand in a blue medical glove, with a pill bottle and a latch tab inside, against maroon scrubs", "contain"]]}, {"name": "Foam models", "renders": [["img/051eac360ebf.jpg", "Refined grey foam model of MediGo standing upright, with its wavy handle tube, top connector and front tab", "contain"], ["img/7cb315bcb257.jpg", "A gloved hand carrying the MediGo foam model by its top handle, held at hip height to show its size", "contain"]]}], renders:[], empty:0 },
     realiste: { title:'Réaliste', process: PROCESS_REALISTE, date:'Fall ’26', tags:['Brand research','Surveys','Sketching','Woodworking','Laser cutting','Magnets','Rendering'], tint:'#ffdcb8', deep:'#ff9a4d', accent:'#b84a0e',
         text:'Réaliste is a desk storage brand I created for working people who are short on storage. My survey showed that people lack places to put their belongings, so I designed Pinnacle, a modular system of triangle and rectangle modules that link together in any arrangement. Add-ons like Crest shelves, Vertex Magnetic Faces, Zenith Boards and the Prime Stand all fit into it, so items stay organized and on display. The name is French for “realistic” and “pragmatic,” and the brand is basic and sleek with pops of color.',
-        facts:[['Project','Brand research and product design'],['Designed for','22–30 year olds starting a first job or upgrading a home office'],['Main product','Pinnacle, a modular desk storage system'],['Add-ons','Crests, Vertex Magnetic Faces, Zenith Boards and the Prime Stand'],['Made with','Surveys, sketching, cardboard mockups and a bent plywood scale model']],
-        groups:[{"name": "Renders", "renders": [["img/e2e48197e3c9.jpg", "Front render of Pinnacle on pink, with triangle units, a blue drawer and shelves on a pink Prime Stand", "contain"], ["img/3cf534c9c082.jpg", "Labeled Pinnacle render: Rectangle Pinnacle Unit, Vertex Magnetic Face, Zenith Magnetic Face, Triangle Pinnacle Unit, Bin and Prime Stand", "contain"], ["img/d32fa9527c76.jpg", "Renders of Pinnacle accessories and the starter kit on pink", "contain"]]}, {"name": "Model", "renders": [["img/739dcf30172f.jpg", "Final model details: Vertex Magnetic Faces with pegs, a pull-out bin, slide-out Crest shelves and hidden magnets", "contain"], ["img/7a909c53a362.jpg", "Configuration examples: the final model rearranged into different setups on a desk", "contain"], ["img/5316f7dfcadd.jpg", "Third prototype, a 3/4 scale model in bent plywood with magnets, pegs and a crest shelf, with notes", "contain"]]}], renders:[], empty:0 },
+        facts:[['Project','Brand research and product design'],['Designed for','22–30 year olds starting a first job or upgrading a home office'],['Main product','Pinnacle, a modular desk storage system'],['Add-ons','Crests, Vertex Magnetic Faces, Zenith Boards and the Prime Stand'],['Made with','Surveys, sketching, woodworking and laser cutting']],
+        groups:[{"name": "Renders", "renders": [["img/e2e48197e3c9.jpg", "Front render of Pinnacle on pink, with triangle units, a blue drawer and shelves on a pink Prime Stand", "wide"], ["img/3cf534c9c082.jpg", "Labeled Pinnacle render: Rectangle Pinnacle Unit, Vertex Magnetic Face, Zenith Magnetic Face, Triangle Pinnacle Unit, Bin and Prime Stand", "wide contain"], ["img/d32fa9527c76.jpg", "Renders of Pinnacle accessories and the starter kit on pink", "wide"]]}, {"name": "Model", "renders": [["img/739dcf30172f.jpg", "Final model details: Vertex Magnetic Faces with pegs, a pull-out bin, slide-out Crest shelves and hidden magnets", "wide"], ["img/7a909c53a362.jpg", "Configuration examples: the final model rearranged into different setups on a desk", "wide"], ["img/5316f7dfcadd.jpg", "Third prototype, a 3/4 scale model in bent plywood with magnets, pegs and a crest shelf, with notes", "wide"]]}], renders:[], empty:0 },
     };
-    const keys = ['juice','drill','watch','candy','sweet','medigo','realiste'];
+    const keys = ['juice','drill','watch','candy','realiste','sweet','medigo'];
     const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
     const esc = t => t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
     const starSvg = '<svg viewBox="0 0 24 24"><path d="M12 2.2c.6 0 1.1.3 1.4.9l2.3 4.7 5.2.8c1.3.2 1.8 1.8.9 2.7l-3.8 3.7.9 5.2c.2 1.3-1.1 2.3-2.3 1.7L12 19.4l-4.6 2.5c-1.2.6-2.5-.4-2.3-1.7l.9-5.2-3.8-3.7c-.9-.9-.4-2.5.9-2.7l5.2-.8 2.3-4.7c.3-.6.8-.9 1.4-.9z" fill="currentColor"/></svg>';

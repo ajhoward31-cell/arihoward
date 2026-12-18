@@ -391,12 +391,13 @@
   .cover-ph svg{width:34px;height:34px;opacity:.8}
   @media (min-width:820px){ .projects .card.medigo .media{width:38%} .card.medigo .body{padding:22px 28px} .card.medigo:hover{transform:translateY(-6px) scale(1.015)} }
   .card.realiste{--tint:#ffd6f2;--deep:#f08fd0;grid-column:1/-1;flex-direction:row;align-items:stretch}
-  .projects .card.realiste .media{width:calc(46% - 8px);aspect-ratio:auto;flex:none;margin:8px 0 8px 8px;align-self:stretch}
-  .card.realiste .media img{object-fit:cover;object-position:50% 60%}
+  .projects .card.realiste .media{width:calc(100% - 16px);aspect-ratio:16/9;flex:none;margin:8px 8px 0}
+  .card.realiste{flex-direction:column}
+  .card.realiste .media img{object-fit:cover;object-position:50% 50%}
   .card.realiste .body{padding:14px 16px 16px;justify-content:center}
   .realiste .date{color:#a3307f} .realiste .body h3{color:#8a2569}
   .card.realiste:hover{transform:scale(1.03) translateY(-4px)}
-  @media (min-width:820px){ .projects .card.realiste .media{width:44%;aspect-ratio:16/10;align-self:center} .card.realiste .body{padding:22px 28px} .card.realiste:hover{transform:translateY(-6px) scale(1.015)} }
+  @media (min-width:820px){ .card.realiste{flex-direction:row} .projects .card.realiste .media{width:46%;aspect-ratio:16/9;align-self:center;margin:8px 0 8px 8px} .card.realiste .body{padding:22px 28px} .card.realiste:hover{transform:translateY(-6px) scale(1.015)} }
   .pr-callout{font:600 17px/1.35 var(--serif);font-style:italic;color:var(--accent,#5a1f45);margin:4px 0}
   .pr-list{margin:0;padding-left:20px;display:grid;gap:4px}
   /* galleries of sketches show the whole image */
